@@ -25,6 +25,7 @@ Leitor técnico. Não explique o básico. O conteúdo é independente de linguag
 | Análise de um harness | `harnesses/<nome>.md` (kebab-case: `claude-code.md`, `codex-cli.md`) |
 | Padrão transversal de harness | `patterns/<tema>.md` |
 | Pesquisa geral de engenharia | `software-engineering/<área>/<tema>.md`, onde área é `architecture`, `testing`, `devops`, `reliability`, `practices` ou `ai-assisted-dev` |
+| Pesquisa de 3D (modelagem, jogos, vídeo, animação) | `3d/<tema>.md`; aqui o Blender pode ser citado como ferramenta de referência |
 | Referência (paper, livro, post, repo) | `references/<tipo>.md` ou `references/<tema>.md`, com resumo de 2-3 linhas e por que importa |
 | Experimento prático | `experiments/AAAA-MM-DD-<tema>.md` |
 | Rascunho ou ideia solta | `notes/` |
@@ -44,6 +45,7 @@ Siga os templates do `README.md` para `harnesses/`, `software-engineering/` e `e
 
 - Ao criar ou revisar uma análise em `harnesses/`, atualize a tabela "Harnesses analisados" do `README.md` (status e data).
 - Ao criar ou revisar um doc em `software-engineering/`, ou a rule derivada dele, atualize a tabela "Pesquisas de engenharia" do `README.md` (rule derivada e data).
+- Ao criar ou revisar um doc em `3d/`, atualize a tabela "Pesquisas de 3D" do `README.md`.
 - Ao citar um padrão que já tem arquivo em `patterns/`, linke o arquivo em vez de repetir o conteúdo.
 - Ao criar o primeiro arquivo real de uma pasta, apague o `.gitkeep` dela.
 

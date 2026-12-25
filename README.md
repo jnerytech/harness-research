@@ -18,6 +18,7 @@ software-engineering/
   reliability/
   practices/
   ai-assisted-dev/
+3d/                     projetos 3D: estrutura, jogos, vídeo e animação
 references/             papers, livros, posts e repos, com resumo e por que importam
 experiments/            testes práticos: AAAA-MM-DD-<tema>.md (hipótese, setup, resultado)
 notes/                  rascunhos e ideias soltas
@@ -43,6 +44,17 @@ Status: `pendente` · `em andamento` · `revisado`
 | [XP Explicada, 1ª ed. (Beck)](software-engineering/practices/beck-xp-explained.md) | practices | [`rules/xp.md`](rules/xp.md) | 2026-11-18 |
 | [User Stories (Lee)](software-engineering/practices/lee-crafting-user-stories.md) | practices | [`rules/user-stories.md`](rules/user-stories.md) | 2026-11-18 |
 | [User Stories Applied (Cohn)](software-engineering/practices/cohn-user-stories-applied.md) | practices | [`rules/user-stories.md`](rules/user-stories.md) | 2026-11-18 |
+
+## Pesquisas de 3D
+
+Frente complementar: como estruturar projetos 3D que escalam e são fáceis de animar, com exemplos no Blender.
+
+| Doc | Cobre | Última revisão |
+|---|---|---|
+| [Estrutura de projeto](3d/project-structure.md) | Base comum a jogo e vídeo: contratos, link, versionamento | 2026-12-25 |
+| [Jogos](3d/games.md) | Kits modulares, orçamento, LOD, export para engine | 2026-12-25 |
+| [Vídeo](3d/video.md) | Shots, render, cor, composição | 2026-12-25 |
+| [Animação](3d/animation.md) | Malha, rig, blocking, clipes, root motion | 2026-12-25 |
 
 ## Convenções
 
