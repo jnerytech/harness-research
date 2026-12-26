@@ -54,6 +54,7 @@ Frente complementar: como estruturar projetos 3D que escalam e são fáceis de a
 |---|---|---|
 | [Estrutura de projeto](3d/project-structure.md) | Base comum a jogo e vídeo: contratos, link, versionamento | 2026-12-25 |
 | [Jogos](3d/games.md) | Kits modulares, orçamento, LOD, export para engine | 2026-12-25 |
+| [Pipeline de assets](3d/asset-pipeline.md) | Fluxograma do briefing ao lançamento, critérios por etapa | 2026-12-26 |
 | [Vídeo](3d/video.md) | Shots, render, cor, composição | 2026-12-25 |
 | [Animação](3d/animation.md) | Malha, rig, blocking, clipes, root motion | 2026-12-25 |
 
