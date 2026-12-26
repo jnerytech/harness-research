@@ -44,6 +44,7 @@ Status: `pendente` · `em andamento` · `revisado`
 | [XP Explicada, 1ª ed. (Beck)](software-engineering/practices/beck-xp-explained.md) | practices | [`rules/xp.md`](rules/xp.md) | 2026-11-18 |
 | [User Stories (Lee)](software-engineering/practices/lee-crafting-user-stories.md) | practices | [`rules/user-stories.md`](rules/user-stories.md) | 2026-11-18 |
 | [User Stories Applied (Cohn)](software-engineering/practices/cohn-user-stories-applied.md) | practices | [`rules/user-stories.md`](rules/user-stories.md) | 2026-11-18 |
+| [Programação de jogos 3D](software-engineering/practices/game-development.md) | practices | n/a | 2026-12-25 |
 
 ## Pesquisas de 3D
 
