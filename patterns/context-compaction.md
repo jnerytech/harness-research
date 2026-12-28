@@ -128,7 +128,7 @@ flowchart TD
 
 1. **Separe log e visão.** O log é append-only; a compaction muda só o que o modelo vê. Permite auditar, refazer e desfazer.
 2. **Trunque na entrada.** É a medida mais barata e evita o loop.
-3. **Dispare com folga.** O resumo também precisa de input e output. Os harnesses acima usam de 85% a 90%; em janela muito grande, compactar antes pode sair mais barato.
+3. **Dispare com folga.** O resumo também precisa de input e output. Strands, Codex e Cline usam de 85% a 90%; em janela muito grande, compactar antes pode sair mais barato.
 4. **Compacte em blocos grandes.** Cada reescrita invalida cache.
 5. **Preserve por código o que é verificável:** arquivos tocados, IDs, tarefas, ações com efeito externo. Deixe para o LLM intenção, decisões e tentativas que falharam.
 6. **Mantenha literais** o pedido atual e os turnos recentes.
@@ -152,7 +152,7 @@ Codex, OpenHands, Cline e LangChain convergem para algo próximo disto:
 ## Próximo passo
 ```
 
-"Tentativas que falharam" é acréscimo meu **[opinião]**: sem isso, o agente tende a repetir o caminho ruim.
+O prompt do LangChain já pede opções rejeitadas e o motivo. "Tentativas que falharam" amplia essa ideia **[opinião]**: sem isso, o agente pode repetir o caminho ruim.
 
 ## 7. O que falta saber
 
