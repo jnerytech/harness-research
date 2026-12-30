@@ -23,6 +23,7 @@ references/             papers, livros, posts e repos, com resumo e por que impo
 experiments/            testes práticos: AAAA-MM-DD-<tema>.md (hipótese, setup, resultado)
 notes/                  rascunhos e ideias soltas
 rules/                  rules do Claude Code prontas para copiar ou linkar em .claude/rules/
+skills/                 skills prontas para copiar ou linkar em .claude/skills/
 ```
 
 ## Harnesses analisados
