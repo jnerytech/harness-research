@@ -46,6 +46,9 @@ Status: `pendente` · `em andamento` · `revisado`
 | [User Stories (Lee)](software-engineering/practices/lee-crafting-user-stories.md) | practices | [`rules/user-stories.md`](rules/user-stories.md) | 2026-11-18 |
 | [User Stories Applied (Cohn)](software-engineering/practices/cohn-user-stories-applied.md) | practices | [`rules/user-stories.md`](rules/user-stories.md) | 2026-11-18 |
 | [Programação de jogos 3D](software-engineering/practices/game-development.md) | practices | n/a | 2026-12-25 |
+| [Agentes de IA no Godot](software-engineering/ai-assisted-dev/ai-game-development.md) | ai-assisted-dev | n/a | 2026-12-29 |
+| [Agentes de IA na Unreal](software-engineering/ai-assisted-dev/ai-unreal-development.md) | ai-assisted-dev | n/a | 2026-12-29 |
+| [Agentes de IA na Unity, com comparação das três engines](software-engineering/ai-assisted-dev/ai-unity-development.md) | ai-assisted-dev | n/a | 2026-12-29 |
 
 ## Pesquisas de 3D
 
