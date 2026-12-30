@@ -5,7 +5,7 @@ description: "Cria modelo 3D pronto para jogo (.glb) a partir de texto ou foto: 
 
 # Modelo 3D para jogo
 
-Entregue um `.glb` que abra em qualquer engine, com escala, pivots, nomes e materiais corretos, e imagens de conferência. O modelo precisa ser bom de ver e fácil de usar no jogo.
+Entregue um `.glb` que abra nas principais engines, com escala, pivots, nomes e materiais corretos, e imagens de conferência. O modelo precisa ser bom de ver e fácil de usar no jogo.
 
 ## 1. Entender o pedido
 
